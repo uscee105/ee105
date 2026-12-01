@@ -18,6 +18,7 @@ Dec 3
 : **Team 9**{: .label .label-blue } Steering-Wheel Controller for Unity Game
 : **Team 10**{: .label .label-blue } Smart Light-Activated Lamp
 : **Team 20**{: .label .label-blue } Piano Note Player
+: [**Project Poll**{: .label .label-purple } Form](https://docs.google.com/forms/d/e/1FAIpQLSfWhA1PlDpfeoP_PYNYB-wfaxzB-Oqc4nP3hcFRxL1WsU3Eaw/viewform)
 : <hr style="margin: 0.5rem 0;">
 : **4:00 – 6:00 PM section**
 : **Team 11**{: .label .label-blue } Behavior-Aware Security Camera
@@ -29,8 +30,7 @@ Dec 3
 : **Team 17**{: .label .label-blue } Music Generator
 : **Team 18**{: .label .label-blue } Workout Optimizer
 : **Team 19**{: .label .label-blue } Computer Vision: Rock-Paper-Scissors
-: <hr style="margin: 0.5rem 0;">
-: [**Project Poll**{: .label .label-purple } Form]()
+: [**Project Poll**{: .label .label-purple } Form](https://docs.google.com/forms/d/e/1FAIpQLSfEk9gj8xcYESxVuTarj0jEsgPl8e5K_rwYPUxgggkHxiZEvQ/viewform)
 
 Dec 10
 : **Final, Thursday, 2:00 - 4:00 PM**{: .label .label-blue }
